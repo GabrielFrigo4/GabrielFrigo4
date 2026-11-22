@@ -13,14 +13,14 @@ Eu vejo este perfil como a **BIOS do meu ecossistema**: o lugar onde mostro não
 
 Para não transformar meu GitHub em uma gaveta bagunçada de códigos soltos, estruturei todo o meu trabalho em torno de **6 ecossistemas federados e soberanos**. Cada um deles resolve uma frente do meu universo de desenvolvimento:
 
-| Hub                                                               | O que acontece por lá?                                                 | Tecnologias Centrais             | Componentes Canônicos                               |
-| :---------------------------------------------------------------- | :--------------------------------------------------------------------- | :------------------------------- | :-------------------------------------------------- |
-| [**`environment`**](https://github.com/GabrielFrigo4/environment) | Minha estação de trabalho portátil, dotfiles e automações de SO        | POSIX Shell, Elisp, Lua, C       | `Setup`, `Shell`, `Vault`, `Profile`, `Editores`    |
-| [**`foundation`**](https://github.com/GabrielFrigo4/foundation)   | Utilitários de sistema, ferramentas de privilégio e acervo canônico    | C99, POSIX.1, LaTeX, Git         | `Sysutils` (`rtdo`/`rtgo`), `Library`, `Raw Text`   |
-| [**`research`**](https://github.com/GabrielFrigo4/research)       | Pesquisa acadêmica em Otimização Combinatória e Grafos na UFABC        | C++23, LaTeX, DIMACS             | `Network Flow` (Fluxo Máximo e Custo Mínimo, Livro) |
-| [**`training`**](https://github.com/GabrielFrigo4/training)       | Maratonas algorítmicas, desafios extremos e treino competitivo         | C++23, Rust, Python, Bash        | `Algorithms` (Templates, CLI `cpt`), `Marathon`     |
-| [**`personal`**](https://github.com/GabrielFrigo4/personal)       | Engines do zero, computação gráfica, servidores de rede e experimentos | C/C++, Rust, SDL3, Lisp, Sockets | `Engines`, `Systems`, `Labs`, `Identity`, `OSS`     |
-| [**`venture`**](https://github.com/GabrielFrigo4/venture)         | Soluções de mercado, logística operacional e produtos completos        | Go, Google OR-Tools, PocketBase  | `OptiLaser` (Motor VRPTW & Copiloto)                |
+| Hub                                                               | O que acontece por lá?                                                | Tecnologias Centrais             | Componentes Canônicos                                    |
+| :---------------------------------------------------------------- | :-------------------------------------------------------------------- | :------------------------------- | :------------------------------------------------------- |
+| [**`environment`**](https://github.com/GabrielFrigo4/environment) | Minha estação de trabalho portátil, dotfiles e automações de SO       | POSIX Shell, Elisp, Lua, C       | `Setup`, `Shell`, `Vault`, `Profile`, `Editores`         |
+| [**`foundation`**](https://github.com/GabrielFrigo4/foundation)   | Utilitários de sistema, ferramentas de privilégio e acervo canônico   | C99, POSIX.1, LaTeX, Git         | `Sysutils` (`rtdo`/`rtgo`), `Library`, `Raw Text`        |
+| [**`research`**](https://github.com/GabrielFrigo4/research)       | Pesquisa acadêmica em Otimização Combinatória e Grafos na UFABC       | C++23, LaTeX, DIMACS             | `Network Flow` (Fluxo Máximo e Custo Mínimo, Livro)      |
+| [**`training`**](https://github.com/GabrielFrigo4/training)       | Maratonas algorítmicas, desafios extremos e treino competitivo        | C++23, Rust, Python, Bash        | `Algorithms` (Templates, CLI `cpt`), `Marathon`          |
+| [**`personal`**](https://github.com/GabrielFrigo4/personal)       | Engines do zero, computação gráfica, servidores de rede e ferramentas | C/C++, Rust, SDL3, Lisp, Sockets | `Graphics`, `Systems`, `Tools`, `Laboratory`, `Identity` |
+| [**`venture`**](https://github.com/GabrielFrigo4/venture)         | Soluções de mercado, logística operacional e produtos completos       | Go, Google OR-Tools, PocketBase  | `OptiLaser` (Motor VRPTW & Copiloto)                     |
 
 ---
 
